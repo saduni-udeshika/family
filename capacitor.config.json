@@ -1,0 +1,15 @@
+{
+  "appId": "com.familyhub.app",
+  "appName": "Family Hub",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "buildOptions": {
+      "keystorePath": null,
+      "keystoreAlias": null
+    }
+  }
+}
